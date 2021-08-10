@@ -38,7 +38,7 @@ Every person is uniquely designed to perceive the world differently and every re
 
 This is not to say that you can not learn from others, but when you've done the work on the most important relationship of all, the relationship you have with yourself - you will know who you are, know what you lack, why you attracted that particular mate and how much you are willing to flex in a relationship.
 
-It's probably wise to take other people's suggestions on longevity with a grain of salt. Who's to say that those [[long relationships](https://www.datingloveandrelationships.xyz/2021/06/know-about-3-stages-of-intimate.html?m=1)] didn't run their course a long time ago, but for whatever reasons of comfort, in the words of the Soulful Singer, Gladys Knight, "neither one of them (us) wants to be the first to say - goodbye"?
+It's probably wise to take other people's suggestions on longevity with a grain of salt. Who's to say that those [[long relationships]https://www.datingloveandrelationships.xyz/2021/05/an-easy-idea-that-you-can-use-today-to_15.html] didn't run their course a long time ago, but for whatever reasons of comfort, in the words of the Soulful Singer, Gladys Knight, "neither one of them (us) wants to be the first to say - goodbye"?
 
 
 
