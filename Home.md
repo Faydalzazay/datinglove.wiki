@@ -2,14 +2,14 @@
 
 Surely you know, at least, one couple that has been together for more years than most of us have been alive, another couple that was together for so long that you thought they would never part, many other couples who have said "I Do" then divorced, and those who just can't seem to keep it together for long at all.
 
-Have you made the assumption that because relationships last long that the people in them are happy? Is it smart to look at what others do and emulate their interpersonal example expecting the same results, after all, aside from longevity, do you know the real results of their relationship?
+Have you made the assumption that because relationships last long that the people in them are happy? Is it smart to look at what others do and emulate their interpersonal example expecting the same results, after all, aside from longevity, do you?
 
 In the Beginning
 Think back to the beginning of a love affair; sharing time, energy and experiences that were mutually enjoyable. Everybody knows the feeling of "new" love...the excitement it brings: the pitter-patter of the heart when you think of your mate, the stomach jitters when they are near and the anxious anticipation of what the future will hold.
 
 What if your goal of longevity is stirring up trouble in your current paradise; your anticipation that what you currently have will remain?
 
-What if planning and expecting based on what you're experiencing, which in the beginning is mostly good, begins to create a wedge in your relationship?
+What if planning and expecting based on what you're experiencing, which in the beginning is mostly good, begins to [create a wedge in your relationship](https://www.datingloveandrelationships.xyz/2021/05/secret-spend-depths-of-mans-longing-for.html?m=1)?
 
 What if you end up sabotaging what you currently have by trying to shape future expectations?
 
